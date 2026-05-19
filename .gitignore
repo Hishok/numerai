@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+data/
+*.parquet
+*.pkl
+submissions/
+__pycache__/
+.env
+EOF
